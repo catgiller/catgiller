@@ -1,7 +1,7 @@
 <p align="center"><img src="./hero.svg?v=1" width="100%" alt="Erva Şahin. Siber güvenliğe yönelen geliştirici, 42 Kocaeli öğrencisi."></p>
 <p align="center"><img src="./about.svg?v=1" width="100%" alt="Çalıştığım alanlar: sistem programlama, ağ, backend ve yapay zekâ ajanları. İlgi alanlarım: siber güvenlik, deneysel projeler, teknik yazı."></p>
 <p align="center"><img src="./stack.svg?v=1" width="100%" alt="C, C++, Linux, Bash, Python, FastAPI, PostgreSQL, JavaScript, Claude API, n8n, Home Assistant, SQLite, KUKA, ABB"></p>
-<p align="center"><img src="./dashboard.svg?v=1" width="100%" alt="Kimlik kartı ve 42 projelerimin özeti"></p>
+<p align="center"><img src="./dashboard.svg?v=eafc6466" width="100%" alt="Kimlik kartı ve 42 projelerimin özeti"></p>
 
 ## Öne çıkan projeler
 
