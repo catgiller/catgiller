@@ -9,7 +9,7 @@
 |---|---|---|
 | [**Bastet**](https://github.com/catgiller/BASTET) | Evimde 7/24 çalışan kişisel yapay zekâ asistanım. Telegram'dan takvimime, maillerime ve ışığa bakıyor. Prompt injection'a karşı kodda duran bir onay kilidi var. Repoda seçilmiş parçalar yer alıyor. | Python, Claude API, n8n, Home Assistant |
 | [**paw.log**](https://catgiller.github.io) | Linux, C++ ve siber güvenlik üzerine teknik blogum. Framework kullanmadan, elle yazdım. | HTML, CSS, JavaScript |
-| **minishell** | Kendi küçük kabuğum: komut çalıştırma, pipe ve yönlendirme. | C |
+| [**minishell**](https://github.com/catgiller/minishell) | Kendi küçük kabuğum: komut çalıştırma, pipe, yönlendirme ve heredoc. Ekip projesi. | C |
 <!-- Yeni proje eklemek için bu satırı kopyala:
 | [**proje**](https://github.com/catgiller/proje) | Tek cümlelik açıklama. | C |
 -->
