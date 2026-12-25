@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-yellow.svg",
+  "backgroundColor": "#111111",
+  "foregroundColor": "#f4f1e8",
+  "strongColor": "#f2c230",
+  "weakColor": "#aaa69a",
+  "radarColor": "#f2c230",
+  "growingAnimation": true,
+  "contribColors": ["#2a2926", "#6b5a22", "#a38527", "#cfa52b", "#f2c230"]
+}
